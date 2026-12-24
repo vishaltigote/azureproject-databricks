@@ -1,0 +1,16 @@
+{
+	"name": "datafactoryazureproj1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1d496fcc-870c-4249-8460-402c5ca4bb09",
+		"tenantId": "79ea6ef9-b6f2-4ff3-a87c-f7d485aa08dc"
+	}
+}
