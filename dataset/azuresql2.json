@@ -1,0 +1,12 @@
+{
+	"name": "azuresql2",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "sqlazurevishal",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
