@@ -1,0 +1,16 @@
+{
+	"name": "factoryazurepojvish",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "85faaa58-ea5c-44e6-8104-c5b541cbef60",
+		"tenantId": "79ea6ef9-b6f2-4ff3-a87c-f7d485aa08dc"
+	}
+}
