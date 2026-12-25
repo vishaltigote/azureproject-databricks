@@ -8,6 +8,8 @@
 				"dependsOn": [],
 				"userProperties": [],
 				"typeProperties": {
+					"isSequential": false,
+					"batchCount": 0,
 					"activities": [
 						{
 							"name": "AzureSQL To DataLake",
