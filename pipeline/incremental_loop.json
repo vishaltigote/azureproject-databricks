@@ -182,7 +182,7 @@
 												"parameters": {
 													"container": "bronze",
 													"folder": {
-														"value": "@item().table",
+														"value": "@{item().table}_cdc",
 														"type": "Expression"
 													},
 													"file": {
