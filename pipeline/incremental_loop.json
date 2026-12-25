@@ -4,12 +4,16 @@
 		"activities": [
 			{
 				"name": "ForEach1",
+				"description": "",
 				"type": "ForEach",
 				"dependsOn": [],
 				"userProperties": [],
 				"typeProperties": {
-					"isSequential": false,
-					"batchCount": 0,
+					"items": {
+						"value": "@pipeline().parameters.input_loop",
+						"type": "Expression"
+					},
+					"isSequential": true,
 					"activities": [
 						{
 							"name": "AzureSQL To DataLake",
